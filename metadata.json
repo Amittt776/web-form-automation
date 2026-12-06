@@ -1,0 +1,8 @@
+{
+  "name": "ChromeFlow Automation Manager",
+  "description": "Multi-window Chrome Manifest V3 visual browser automation manager for administrative, data-entry, vertical list, pagination, and multi-tab download workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

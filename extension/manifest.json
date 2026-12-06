@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "ChromeFlow Automation Manager",
+  "version": "1.0.0",
+  "description": "Centralized multi-window Chrome automation manager for repetitive administrative, data-entry, vertical list, pagination, and multi-tab download workflows.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "downloads",
+    "alarms"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Open ChromeFlow Automation Manager",
+    "default_icon": {
+      "16": "assets/icon16.png",
+      "48": "assets/icon48.png",
+      "128": "assets/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icon16.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "dashboard/*"
+      ],
+      "matches": []
+    }
+  ]
+}
